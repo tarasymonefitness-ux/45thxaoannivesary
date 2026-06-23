@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>'Tis the Season to Shine — 45 Years | Xi Alpha Omega Chapter</title>
+<meta name="description" content="Alpha Kappa Alpha Sorority, Inc. — Xi Alpha Omega Chapter celebrates 45 years of Pearls, Purpose, and Leadership. Sunday, December 6, 2026 · Royal Sonesta Galleria, Houston.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --evergreen:#12300C;
+    --evergreen-2:#1C3B14;
+    --forest:#264C1C;
+    --forest-card:#22451A;
+    --line:rgba(247,238,225,.14);
+    --salmon:#E8829B;
+    --rose:#D4607E;
+    --blush:#F7D2DD;
+    --cream:#FBF6EC;
+    --pearl:#F1E8D8;
+    --gold:#C9A24B;
+    --gold-soft:#E4CD93;
+    --ink:#203018;
+    --ink-soft:#4A5A40;
+    --display:'Playfair Display',Georgia,serif;
+    --body:'EB Garamond',Georgia,serif;
+    --label:'Jost',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--body);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    font-size:19px;
+  }
+  a{color:inherit}
+  .wrap{width:min(1080px,92vw);margin-inline:auto}
+  .eyebrow{
+    font-family:var(--label);
+    text-transform:uppercase;
+    letter-spacing:.34em;
+    font-size:.72rem;
+    font-weight:600;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(120% 90% at 12% 8%, rgba(201,162,75,.20), transparent 42%),
+      radial-gradient(90% 70% at 88% 4%, rgba(232,130,155,.16), transparent 46%),
+      radial-gradient(130% 120% at 50% 120%, rgba(125,184,72,.14), transparent 55%),
+      linear-gradient(160deg,var(--evergreen-2),var(--evergreen) 70%);
+    color:var(--cream);
+    overflow:hidden;
+    padding:clamp(2.4rem,5vw,4rem) 0 clamp(3rem,6vw,5rem);
+    text-align:center;
+  }
+  .sparkle{position:absolute;border-radius:50%;pointer-events:none}
+  .pearl{
+    background:radial-gradient(circle at 35% 30%, #fff, #e9ddd0 55%, #b9a890 100%);
+    box-shadow:0 0 10px rgba(255,255,255,.25);
+  }
+  .glint{background:radial-gradient(circle, rgba(228,205,147,.9), transparent 65%)}
+  .hero .wrap{position:relative;z-index:2}
+  .crest{
+    font-family:var(--display);
+    font-weight:700;
+    font-style:italic;
+    font-size:clamp(1rem,2.4vw,1.25rem);
+    color:var(--gold-soft);
+    letter-spacing:.01em;
+  }
+  .crest span{display:block;font-style:normal;font-size:.86em;color:var(--cream);letter-spacing:.06em;margin-top:.15rem}
+  .season{
+    font-family:var(--display);
+    font-weight:800;
+    line-height:.98;
+    font-size:clamp(2.6rem,8vw,5.4rem);
+    margin:1.5rem 0 .2rem;
+    color:var(--salmon);
+    text-shadow:0 2px 30px rgba(0,0,0,.35);
+  }
+  .season em{
+    display:block;
+    font-style:italic;
+    font-weight:600;
+    color:var(--gold-soft);
+    font-size:.62em;
+    margin-top:.1em;
+  }
+  .subtitle{
+    font-family:var(--display);
+    font-weight:500;
+    font-size:clamp(1.15rem,3.2vw,1.9rem);
+    max-width:18ch;
+    margin:.6rem auto 0;
+    color:var(--cream);
+  }
+  .pearl-rule{
+    display:flex;align-items:center;justify-content:center;gap:.55rem;
+    margin:1.6rem 0 1.4rem;
+  }
+  .pearl-rule i{width:9px;height:9px;border-radius:50%;display:block;
+    background:radial-gradient(circle at 35% 30%, #fff, #e9ddd0 55%, #b9a890 100%)}
+  .pearl-rule span{height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gold) 50%,transparent)}
+
+  .when{
+    font-family:var(--label);
+    text-transform:uppercase;
+    letter-spacing:.18em;
+    font-size:clamp(.82rem,2vw,1rem);
+    font-weight:500;
+    display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;justify-content:center;align-items:center;
+    color:var(--pearl);
+  }
+  .when b{color:var(--salmon);font-weight:600}
+  .when .dot{color:var(--gold)}
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:2rem}
+  .btn{
+    font-family:var(--label);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:.82rem;
+    text-decoration:none;
+    padding:.95rem 1.7rem;
+    border-radius:999px;
+    display:inline-flex;align-items:center;gap:.5rem;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn-primary{background:var(--salmon);color:#3a1420;box-shadow:0 8px 24px rgba(232,130,155,.3)}
+  .btn-primary:hover{transform:translateY(-2px);background:#f193aa;box-shadow:0 12px 30px rgba(232,130,155,.42)}
+  .btn-ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(247,238,225,.4)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:var(--gold-soft);color:var(--gold-soft)}
+  .btn:focus-visible{outline:3px solid var(--gold-soft);outline-offset:3px}
+
+  /* ---------- COUNTDOWN ---------- */
+  .countdown{margin-top:2.6rem}
+  .countdown .lab{
+    font-family:var(--label);text-transform:uppercase;letter-spacing:.28em;
+    font-size:.66rem;color:var(--gold-soft);margin-bottom:.9rem;font-weight:600;
+  }
+  .clock{display:flex;gap:clamp(.5rem,2.5vw,1.4rem);justify-content:center}
+  .unit{min-width:clamp(62px,16vw,96px)}
+  .unit b{
+    font-family:var(--display);font-weight:800;
+    font-size:clamp(1.9rem,6vw,3rem);
+    display:block;line-height:1;color:var(--cream);
+    background:rgba(247,238,225,.06);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:.5rem .2rem .55rem;
+  }
+  .unit small{
+    font-family:var(--label);text-transform:uppercase;letter-spacing:.16em;
+    font-size:.6rem;color:var(--pearl);display:block;margin-top:.5rem;opacity:.85;
+  }
+
+  /* ---------- STATUS BOARD ---------- */
+  .board{background:var(--cream);padding:clamp(2.6rem,6vw,4.2rem) 0}
+  .section-head{text-align:center;margin-bottom:2.2rem}
+  .section-head .eyebrow{color:var(--rose)}
+  .section-head h2{
+    font-family:var(--display);font-weight:800;color:var(--forest);
+    font-size:clamp(1.7rem,4.4vw,2.6rem);margin-top:.5rem;line-height:1.1;
+  }
+  .section-head p{color:var(--ink-soft);max-width:54ch;margin:.7rem auto 0;font-size:1.05rem}
+
+  .status-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .status{
+    border:1px solid #e7ddc9;border-radius:18px;padding:1.5rem 1.4rem;
+    background:#fff;position:relative;
+  }
+  .status .tier{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--ink-soft)}
+  .status .price{font-family:var(--display);font-weight:800;font-size:2rem;color:var(--forest);margin:.35rem 0 .15rem}
+  .status .meta{font-size:.98rem;color:var(--ink-soft)}
+  .pill{
+    display:inline-block;font-family:var(--label);font-weight:600;text-transform:uppercase;
+    letter-spacing:.1em;font-size:.66rem;padding:.36rem .7rem;border-radius:999px;margin-top:1rem;
+  }
+  .pill.live{background:#e7f1dd;color:#33611f;border:1px solid #bcd9a6}
+  .pill.open{background:var(--blush);color:#a23457;border:1px solid #f0b6c6}
+  .pill.closed{background:#efe7e0;color:#8a7a6c;border:1px solid #ddcfc2}
+  .status.is-closed{opacity:.78}
+  .status.is-closed .price{color:#9a8c7d;text-decoration:line-through;text-decoration-thickness:1.5px}
+
+  /* ---------- DETAILS ---------- */
+  .details{background:var(--forest);color:var(--cream);padding:clamp(2.8rem,6vw,4.4rem) 0}
+  .details .section-head h2{color:var(--cream)}
+  .details .section-head .eyebrow{color:var(--gold-soft)}
+  .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-bottom:2rem}
+  .detail{
+    background:var(--forest-card);border:1px solid var(--line);border-radius:18px;
+    padding:1.6rem;text-align:center;
+  }
+  .detail .ico{font-family:var(--display);font-style:italic;font-weight:600;color:var(--gold-soft);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+  .detail h3{font-family:var(--display);font-weight:700;font-size:1.5rem;margin:.5rem 0 .25rem;color:var(--salmon)}
+  .detail p{color:var(--pearl);font-size:1.04rem}
+  .detail a.map{
+    font-family:var(--label);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--gold-soft);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;
+    display:inline-block;margin-top:.7rem;font-weight:500;
+  }
+  .detail a.map:hover{color:#fff}
+
+  /* ---------- TICKETS + JOURNAL panels ---------- */
+  .panels{background:var(--cream);padding:clamp(2.8rem,6vw,4.6rem) 0}
+  .panel{
+    display:grid;grid-template-columns:1.05fr 1fr;gap:1.6rem;align-items:stretch;
+    border:1px solid #e7ddc9;border-radius:22px;overflow:hidden;background:#fff;
+    margin-bottom:1.6rem;
+  }
+  .panel .copy{padding:clamp(1.8rem,4vw,2.8rem)}
+  .panel .copy h3{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.5vw,2.1rem);color:var(--forest);line-height:1.12}
+  .panel .copy .lead{color:var(--ink-soft);margin:.7rem 0 1.3rem;font-size:1.06rem}
+  .panel ul{list-style:none;margin:0 0 1.4rem}
+  .panel li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #efe7da}
+  .panel li:last-child{border-bottom:0}
+  .panel li span:first-child{color:var(--ink)}
+  .panel li b{font-family:var(--display);font-weight:700;color:var(--rose);white-space:nowrap}
+  .panel li small{font-family:var(--label);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+  .panel .aside{
+    background:
+      radial-gradient(90% 80% at 80% 10%, rgba(201,162,75,.22), transparent 55%),
+      linear-gradient(160deg,var(--evergreen-2),var(--evergreen));
+    color:var(--cream);padding:clamp(1.8rem,4vw,2.6rem);
+    display:flex;flex-direction:column;justify-content:center;gap:.4rem;text-align:center;
+  }
+  .panel .aside .big{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,3.4rem);color:var(--salmon);line-height:1}
+  .panel .aside .big small{display:block;font-family:var(--label);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);font-weight:500;margin-bottom:.4rem}
+  .panel .aside .note{color:var(--pearl);font-size:.98rem;margin-top:.3rem}
+  .panel .aside .btn{margin-top:1.2rem;align-self:center}
+  .panel .copy .btn{margin-top:.2rem}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--forest);color:var(--cream);padding:clamp(2.8rem,6vw,4.4rem) 0}
+  .faq .section-head h2{color:var(--cream)}
+  .faq .section-head .eyebrow{color:var(--gold-soft)}
+  .faq-list{max-width:760px;margin-inline:auto}
+  details.qa{border-bottom:1px solid var(--line);padding:1.1rem 0}
+  details.qa summary{
+    font-family:var(--display);font-weight:600;font-size:1.22rem;cursor:pointer;list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--cream);
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::after{content:'+';font-family:var(--label);color:var(--gold-soft);font-size:1.4rem;transition:transform .2s}
+  details.qa[open] summary::after{content:'–'}
+  details.qa p{color:var(--pearl);margin-top:.7rem;font-size:1.05rem}
+  details.qa a{color:var(--salmon);text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--evergreen);color:var(--pearl);padding:clamp(2.4rem,5vw,3.4rem) 0;text-align:center}
+  footer .crest{margin-bottom:1rem}
+  footer .flinks{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:center;margin:1.2rem 0;
+    font-family:var(--label);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+  footer .flinks a{color:var(--gold-soft);text-decoration:none}
+  footer .flinks a:hover{color:#fff}
+  footer .fine{font-size:.92rem;color:rgba(241,232,216,.6);margin-top:1rem}
+  footer .fine a{color:var(--salmon)}
+
+  @media(max-width:760px){
+    body{font-size:18px}
+    .status-grid,.detail-grid{grid-template-columns:1fr}
+    .panel{grid-template-columns:1fr}
+    .panel .aside{order:-1}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto !important;transition:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <!-- decorative pearls + glints -->
+  <span class="sparkle pearl" style="width:14px;height:14px;top:18%;left:6%"></span>
+  <span class="sparkle pearl" style="width:9px;height:9px;top:30%;left:10%"></span>
+  <span class="sparkle pearl" style="width:11px;height:11px;top:12%;right:8%"></span>
+  <span class="sparkle pearl" style="width:8px;height:8px;top:24%;right:13%"></span>
+  <span class="sparkle pearl" style="width:13px;height:13px;bottom:14%;right:7%"></span>
+  <span class="sparkle pearl" style="width:7px;height:7px;bottom:22%;left:9%"></span>
+  <span class="sparkle glint" style="width:120px;height:120px;top:8%;left:-2%"></span>
+  <span class="sparkle glint" style="width:90px;height:90px;bottom:6%;right:-1%"></span>
+
+  <div class="wrap">
+    <p class="crest">Alpha Kappa Alpha Sorority, Incorporated&reg;<span>Xi Alpha Omega Chapter</span></p>
+
+    <h1 class="season">&lsquo;Tis the Season to Shine<em>Celebrating 45 Years</em></h1>
+    <p class="subtitle">of Pearls, Purpose &amp; Leadership</p>
+
+    <div class="pearl-rule"><span></span><i></i><span></span></div>
+
+    <p class="when">
+      <span>Sunday, <b>December 6, 2026</b></span>
+      <span class="dot">&bull;</span>
+      <span><b>2:00 PM</b></span>
+      <span class="dot">&bull;</span>
+      <span>Royal Sonesta Galleria, Houston</span>
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://akasxaoc.memberclicks.net/45thanniversary-general">Get Tickets &mdash; $150</a>
+      <a class="btn btn-ghost" href="#journal">Reserve a Journal Ad</a>
+    </div>
+
+    <div class="countdown">
+      <p class="lab">Counting down to the celebration</p>
+      <div class="clock" id="clock" aria-live="polite">
+        <div class="unit"><b id="d">--</b><small>Days</small></div>
+        <div class="unit"><b id="h">--</b><small>Hours</small></div>
+        <div class="unit"><b id="m">--</b><small>Minutes</small></div>
+        <div class="unit"><b id="s">--</b><small>Seconds</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ STATUS BOARD ============ -->
+<section class="board" id="tickets">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">At a Glance</p>
+      <h2>Where things stand</h2>
+      <p>One place to track every way to be part of the 45th. Early bird seats are gone &mdash; general admission is open now, and Souvenir Journal ad space is still available.</p>
+    </div>
+    <div class="status-grid">
+      <div class="status is-closed">
+        <p class="tier">Early Bird &middot; First 100 Members</p>
+        <p class="price">$125</p>
+        <p class="meta">June 1&ndash;30 special pricing</p>
+        <span class="pill closed">Sold Out</span>
+      </div>
+      <div class="status">
+        <p class="tier">General Admission</p>
+        <p class="price">$150</p>
+        <p class="meta">Open to all sorors &amp; guests &middot; buy several in one checkout</p>
+        <span class="pill live">On Sale Now</span>
+      </div>
+      <div class="status">
+        <p class="tier">Souvenir Journal Ads</p>
+        <p class="price">$50&ndash;$150</p>
+        <p class="meta">Honor a soror, business, or milestone in the keepsake journal</p>
+        <span class="pill open">Now Accepting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DETAILS ============ -->
+<section class="details" id="details">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The Celebration</p>
+      <h2>Event details</h2>
+    </div>
+    <div class="detail-grid">
+      <div class="detail">
+        <p class="ico">When</p>
+        <h3>Sunday, Dec 6</h3>
+        <p>2026 &middot; 2:00 PM</p>
+      </div>
+      <div class="detail">
+        <p class="ico">Where</p>
+        <h3>Royal Sonesta</h3>
+        <p>Galleria &middot; 2222 W Loop S<br>Houston, TX 77027</p>
+        <a class="map" href="https://maps.google.com/?q=Royal+Sonesta+Houston+Galleria,+2222+W+Loop+S,+Houston,+TX+77027" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+      <div class="detail">
+        <p class="ico">The Occasion</p>
+        <h3>45 Years</h3>
+        <p>Pearls, Purpose<br>&amp; Leadership</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PANELS: tickets + journal ============ -->
+<section class="panels">
+  <div class="wrap">
+
+    <!-- General Admission -->
+    <article class="panel">
+      <div class="copy">
+        <h3>General admission tickets</h3>
+        <p class="lead">Join the chapter for an afternoon honoring 45 years of sisterhood and service. Tickets are $150 each, and you can purchase several in a single checkout for your family, line sisters, or guests.</p>
+        <ul>
+          <li><span>General admission ticket</span><b>$150</b></li>
+          <li><span>Multiple tickets per order</span><small>Yes &mdash; one checkout</small></li>
+        </ul>
+        <a class="btn btn-primary" href="https://akasxaoc.memberclicks.net/45thanniversary-general">Purchase Tickets</a>
+      </div>
+      <div class="aside">
+        <p class="big"><small>Per Ticket</small>$150</p>
+        <p class="note">On sale now &middot; Royal Sonesta Galleria</p>
+      </div>
+    </article>
+
+    <!-- Souvenir Journal -->
+    <article class="panel" id="journal">
+      <div class="copy">
+        <h3>Souvenir Journal ads</h3>
+        <p class="lead">Celebrate a soror, congratulate the chapter, or promote your business in the keepsake Souvenir Journal. Choose your ad size, then add the optional design fee if you&rsquo;d like help building your page.</p>
+        <ul>
+          <li><span>Full page ad</span><b>$150</b></li>
+          <li><span>Half page ad</span><b>$100</b></li>
+          <li><span>Quarter page ad</span><b>$50</b></li>
+          <li><span>Design assistance <small>Optional</small></span><b>+$25</b></li>
+        </ul>
+        <a class="btn btn-primary" href="https://akasxaoc.memberclicks.net/45thxaoanniversarysouvenirjournal">Reserve Ad Space</a>
+      </div>
+      <div class="aside">
+        <p class="big"><small>Starting At</small>$50</p>
+        <p class="note">Full, half &amp; quarter pages &middot; design help available</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Good to Know</p>
+      <h2>Frequently asked</h2>
+    </div>
+    <div class="faq-list">
+      <details class="qa" open>
+        <summary>Are early bird tickets still available?</summary>
+        <p>No &mdash; the $125 early bird rate for the first 100 chapter members has sold out. General admission tickets are now $150 and <a href="https://akasxaoc.memberclicks.net/45thanniversary-general">on sale here</a>.</p>
+      </details>
+      <details class="qa">
+        <summary>Can I buy more than one ticket at a time?</summary>
+        <p>Yes. The general admission link lets you purchase multiple tickets in a single transaction, so you can check out for your whole party at once.</p>
+      </details>
+      <details class="qa">
+        <summary>How do I purchase a Souvenir Journal ad?</summary>
+        <p>Use the <a href="https://akasxaoc.memberclicks.net/45thxaoanniversarysouvenirjournal">Souvenir Journal link</a> to choose a full, half, or quarter page, with an optional $25 design assistance add-on. Ad space is unlimited and open to the public.</p>
+      </details>
+      <details class="qa">
+        <summary>Where is the celebration being held?</summary>
+        <p>The Royal Sonesta Galleria, 2222 W Loop S, Houston, TX 77027, on Sunday, December 6, 2026 at 2:00 PM.</p>
+      </details>
+      <details class="qa">
+        <summary>Who can I contact with questions?</summary>
+        <p>For ticketing and payment questions, reach the chapter&rsquo;s Financial Secretary office at <a href="mailto:financialsecretary@xialphaomega.com">financialsecretary@xialphaomega.com</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <p class="crest">Alpha Kappa Alpha Sorority, Incorporated&reg;<span>Xi Alpha Omega Chapter</span></p>
+    <div class="pearl-rule"><span></span><i></i><span></span></div>
+    <div class="flinks">
+      <a href="https://akasxaoc.memberclicks.net/45thanniversary-general">Tickets</a>
+      <a href="https://akasxaoc.memberclicks.net/45thxaoanniversarysouvenirjournal">Journal Ads</a>
+      <a href="#details">Event Details</a>
+      <a href="mailto:financialsecretary@xialphaomega.com">Contact</a>
+    </div>
+    <p class="fine">&lsquo;Tis the Season to Shine &middot; Celebrating 45 Years of Pearls, Purpose &amp; Leadership<br>
+    Questions? <a href="mailto:financialsecretary@xialphaomega.com">financialsecretary@xialphaomega.com</a></p>
+  </div>
+</footer>
+
+<script>
+  // Countdown to Sun Dec 6, 2026, 2:00 PM Central (UTC-6)
+  var target = new Date('2026-12-06T14:00:00-06:00').getTime();
+  var ids = {d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var diff = target - Date.now();
+    if(diff<=0){
+      document.getElementById('clock').innerHTML='<p style="font-family:var(--display);font-size:1.6rem;color:var(--salmon)">The celebration is here \u2014 welcome!</p>';
+      clearInterval(timer);return;
+    }
+    var s=Math.floor(diff/1000);
+    ids.d.textContent = Math.floor(s/86400);
+    ids.h.textContent = pad(Math.floor(s%86400/3600));
+    ids.m.textContent = pad(Math.floor(s%3600/60));
+    ids.s.textContent = pad(s%60);
+  }
+  tick();
+  var timer=setInterval(tick,1000);
+</script>
+</body>
+</html>
